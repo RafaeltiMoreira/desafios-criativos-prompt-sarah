@@ -1,7 +1,7 @@
 
-# Cronograma de Estudos — Rede SARAH 2027
+# Cronograma de Estudos - Rede SARAH 2027
 
-## Analista de TI — Desenvolvimento
+## Analista de TI - Desenvolvimento
 
 - **Edital:** nº 13/2026
 - **Processo Seletivo:** 13.1/2026
@@ -57,7 +57,7 @@ Considerando a experiência prévia com desenvolvimento Front-end e Back-end, re
 
 ---
 
-## 3. Semana preparatória — Diagnóstico
+## 3. Semana preparatória - Diagnóstico
 
 **Período:** 30/11/2026 a 06/12/2026
 
@@ -72,7 +72,7 @@ Considerando a experiência prévia com desenvolvimento Front-end e Back-end, re
 
 ## 4. Cronograma semanal
 
-### Semana 1 — Engenharia de Dados e Banco de Dados
+### Semana 1 - Engenharia de Dados e Banco de Dados
 
 **Período:** 07/12/2026 a 13/12/2026  
 **Prioridade:** Alta
@@ -100,7 +100,7 @@ Considerando a experiência prévia com desenvolvimento Front-end e Back-end, re
 
 ---
 
-### Semana 2 — Desenvolvimento Back-end e tecnologias Microsoft
+### Semana 2 - Desenvolvimento Back-end e tecnologias Microsoft
 
 **Período:** 14/12/2026 a 20/12/2026  
 **Prioridade:** Alta
@@ -129,7 +129,7 @@ Considerando a experiência prévia com desenvolvimento Front-end e Back-end, re
 
 ---
 
-### Semana 3 — Desenvolvimento Front-end e Arquitetura Web
+### Semana 3 - Desenvolvimento Front-end e Arquitetura Web
 
 **Período:** 21/12/2026 a 27/12/2026  
 **Prioridade:** Média-alta
@@ -158,7 +158,7 @@ Considerando a experiência prévia com desenvolvimento Front-end e Back-end, re
 
 ---
 
-### Semana 4 — Engenharia de Software, DevOps e Gestão de TI
+### Semana 4 - Engenharia de Software, DevOps e Gestão de TI
 
 **Período:** 28/12/2026 a 03/01/2027  
 **Prioridade:** Alta
@@ -189,7 +189,7 @@ Considerando a experiência prévia com desenvolvimento Front-end e Back-end, re
 
 ---
 
-### Semana 5 — Arquitetura de Software
+### Semana 5 - Arquitetura de Software
 
 **Período:** 04/01/2027 a 10/01/2027  
 **Prioridade:** Alta
@@ -221,7 +221,7 @@ Considerando a experiência prévia com desenvolvimento Front-end e Back-end, re
 
 ---
 
-### Semana 6 — Inteligência Artificial e LGPD
+### Semana 6 - Inteligência Artificial e LGPD
 
 **Período:** 11/01/2027 a 17/01/2027  
 **Prioridade:** Alta
@@ -254,7 +254,7 @@ Considerando a experiência prévia com desenvolvimento Front-end e Back-end, re
 
 ---
 
-### Semana 7 — Engenharia e Análise de Dados avançada
+### Semana 7 - Engenharia e Análise de Dados avançada
 
 **Período:** 18/01/2027 a 24/01/2027  
 **Prioridade:** Alta
@@ -286,7 +286,7 @@ Considerando a experiência prévia com desenvolvimento Front-end e Back-end, re
 
 ---
 
-### Semana 8 — Revisão final e simulados
+### Semana 8 - Revisão final e simulados
 
 **Período:** 25/01/2027 a 30/01/2027  
 **Prioridade:** Máxima
@@ -383,7 +383,7 @@ Priorizar a recuperação ativa do conhecimento por meio de questões, explicaç
 
 A prova discursiva deve ser tratada como uma resposta técnica aplicada, e não como uma redação dissertativa genérica.
 
-### 7.1. Estrutura sugerida — até 30 linhas
+### 7.1. Estrutura sugerida - até 30 linhas
 
 | Linhas | Etapa | Conteúdo |
 |---|---|---|
