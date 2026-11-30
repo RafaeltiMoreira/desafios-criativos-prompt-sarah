@@ -293,13 +293,13 @@ Considerando a experiência prévia com desenvolvimento Front-end e Back-end, re
 
 | Data | Disciplina | Tópicos prioritários | Treino prático |
 |---|---|---|---|
-| 25/01 — Segunda | Engenharia e Análise de Dados | SQL, PL/SQL, normalização, ETL, índices e transações | 30 questões |
-| 26/01 — Terça | Desenvolvimento | C#, VB.NET, VB6, ASP.NET, Entity Framework, Vue.js e autenticação | 30 questões |
-| 27/01 — Quarta | Arquitetura de Software | SOLID, Design Patterns, microsserviços, APIs e mensageria | 30 questões |
-| 28/01 — Quinta | Engenharia de Software, IA e Governança | Scrum, testes, CI/CD, MCP, A2A e LGPD | 30 questões e uma discursiva |
-| 29/01 — Sexta | Simulado completo | Todas as disciplinas | 60 questões e uma discursiva |
-| 30/01 — Sábado | Revisão consolidada | Caderno de erros e conceitos prioritários | Revisão leve |
-| 31/01 — Domingo | Aplicação das provas | — | — |
+| 25/01 - Segunda | Engenharia e Análise de Dados | SQL, PL/SQL, normalização, ETL, índices e transações | 30 questões |
+| 26/01 - Terça | Desenvolvimento | C#, VB.NET, VB6, ASP.NET, Entity Framework, Vue.js e autenticação | 30 questões |
+| 27/01 - Quarta | Arquitetura de Software | SOLID, Design Patterns, microsserviços, APIs e mensageria | 30 questões |
+| 28/01 - Quinta | Engenharia de Software, IA e Governança | Scrum, testes, CI/CD, MCP, A2A e LGPD | 30 questões e uma discursiva |
+| 29/01 - Sexta | Simulado completo | Todas as disciplinas | 60 questões e uma discursiva |
+| 30/01 - Sábado | Revisão consolidada | Caderno de erros e conceitos prioritários | Revisão leve |
+| 31/01 - Domingo | Aplicação das provas | — | — |
 
 #### Metas
 
@@ -387,10 +387,10 @@ A prova discursiva deve ser tratada como uma resposta técnica aplicada, e não 
 
 | Linhas | Etapa | Conteúdo |
 |---|---|---|
-| 1–4 | Conceituação | Definição direta do assunto solicitado |
-| 5–12 | Fundamentação | Características, princípios e funcionamento |
-| 13–24 | Aplicação técnica | Exemplos, integração, benefícios e limitações |
-| 25–30 | Síntese | Fechamento técnico relacionado ao problema |
+| 1 - 4 | Conceituação | Definição direta do assunto solicitado |
+| 5 - 12 | Fundamentação | Características, princípios e funcionamento |
+| 13 - 24 | Aplicação técnica | Exemplos, integração, benefícios e limitações |
+| 25 - 30 | Síntese | Fechamento técnico relacionado ao problema |
 
 A estrutura deve ser adaptada aos comandos específicos do enunciado.
 
@@ -547,15 +547,15 @@ Registrar questões erradas e questões respondidas corretamente por tentativa o
 
 ## 11. Checklist geral de execução
 
-- [ ] Semana preparatória — Diagnóstico.
-- [ ] Semana 1 — Engenharia de Dados e SQL.
-- [ ] Semana 2 — Back-end e tecnologias Microsoft.
-- [ ] Semana 3 — Front-end e Arquitetura Web.
-- [ ] Semana 4 — Engenharia de Software, DevOps e Gestão de TI.
-- [ ] Semana 5 — Arquitetura de Software.
-- [ ] Semana 6 — Inteligência Artificial e LGPD.
-- [ ] Semana 7 — Engenharia e Análise de Dados.
-- [ ] Semana 8 — Revisão final e simulados.
+- [ ] Semana preparatória - Diagnóstico.
+- [ ] Semana 1 - Engenharia de Dados e SQL.
+- [ ] Semana 2 - Back-end e tecnologias Microsoft.
+- [ ] Semana 3 - Front-end e Arquitetura Web.
+- [ ] Semana 4 - Engenharia de Software, DevOps e Gestão de TI.
+- [ ] Semana 5 - Arquitetura de Software.
+- [ ] Semana 6 - Inteligência Artificial e LGPD.
+- [ ] Semana 7 - Engenharia e Análise de Dados.
+- [ ] Semana 8 - Revisão final e simulados.
 - [ ] Revisão integral do caderno de erros.
 - [ ] Treinamento de respostas discursivas manuscritas.
 - [ ] Conferência das informações de aplicação das provas.
