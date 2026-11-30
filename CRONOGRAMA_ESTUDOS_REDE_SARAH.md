@@ -4,7 +4,7 @@
 ## Analista de TI - Desenvolvimento
 
 - **Edital:** nº 13/2026
-- **Processo Seletivo:** 13.1/2026
+- **Publicação do edital:** 13/11/2026
 - **Área:** Desenvolvimento
 - **Data prevista da prova:** 31/01/2027
 - **Período de preparação:** 07/12/2026 a 30/01/2027
